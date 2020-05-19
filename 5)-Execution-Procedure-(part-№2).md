@@ -1,0 +1,13 @@
+<p>When the user finishes the quiz he will see a congratulatory message about the end of the quiz and his score (see figure 3).</p>
+<p align="center"><img src="https://lh3.googleusercontent.com/0rURAkiffH7T99gJgYBiwfVPLXg4beeGt9GwdGFjhJZd7_mlP-5JcsfxlPQQf8AT8Zk6WTKKboyxH2Ko2d7IBLHfOuSEyPXoVlSNbbGbFpbehm4kHe8ZhuM_uQD9ucNbtAf1UzmiYThDjOh3ZpvnAl5CxjEYCFzRvXcOKymG420vQqi4VLXhZb325U_0xasXz3FVENGff5c82mX3aNwR8hegO4I10Op8RabHY_3pCVvAx8E5JQGUTfYvRdzmqyLTdOTPlSphWp0E0C5iiQZrdjszYVFzAo1mlgd_7gBmkoba2efAe54k1bkpxZR_f5TSpi3l1d_NbK_UXzch089XCZh6zdEd3up3OaG2SJggs_dzAl924F9SafJn8j02KgTwfYKN4vfktHYytARppnx1lLtZNoKjON5_1lZNrxGn46AEl9PbfM6HgJYlGRn29-ZJtyEpHezGoqv_zxbhYZh210bVNcEP96X7Qiw3Ew6XbN0wg_lx2_5eqADPboN0PPrBu899IrFtB77K0uJvMwirOPhOqk5zsU9moAdLkGy5ZOqIUbbWitXFQ1FS1utias7uEwZFCI9B6TTxfIq0_gr7cthFQ4MwBKzrYOkfOES9uFYbseirT1w3gks4Hd2MwaEgobagXN-fZdokmQSpVQQ8idVwbhe-5pV79rWnFJpmX0drXm55XH1UxTBEdGAJ=w1350-h588-no?authuser=1"/></p>
+<p align="center"><i><b>Figure 3.</b> Page with the score of user.</i></p>
+
+<p>If he presses the button <b>“Try again?”</b> then the quiz will start anew with the same questions only in a different order. If he clicks the button <b>“Exit”</b>, he will return to the main page (see figure 4). </p>
+<p align="center"><img src="https://lh3.googleusercontent.com/pw/ACtC-3evDzQ65JBFa9Lo4LnV-alZC-sXTn5mn1byT24WTpMcMlHlBTugCwKV2ooYlL7yA3K7YrGPryN-0N48ZSYIb6J5t-GXHfkRC5SwdaH4BKxiRcHWTbQuZvSImW81IQQ2JTqNHdNqv898gnQEqgQiA_I=w1006-h437-no?authuser=1"/></p>
+<p align="center"><i><b>Figure 4.</b> Returning to the main page.</i></p>
+
+<p>When a person clicks on a button <b>“Are you admin?”</b>, it will open a Log In page (see figure 5).</p>
+<p align="center"><img src="https://lh3.googleusercontent.com/zIr6nIG0SrAK8yN1Wf0Ntj04Ve04pPWTn6xUBHfrSUrAUixV1K7EhhPxlZXjSMKBCKyZ9civd6l3zoR-8LjMHubvnabio5Vhi7UxfixDwUQELfUCO4woOdD0okAlH5gQWLyigQdQnU-wXQUyhdOAcewIEnvF6dbFl40d5t9JGQlzfj3m8LLxLbHji-nEHKzK8HeGNOADkqfIb0HSyUHtua3L1QdnpbLzgYSFSUutLUHQtxxt2BDlpxpWHtEgzsJm_H779TPVW_x1aSjXXKziQFnRXeeArNghdog8VeqLr3J1K_W77StrMZfEYASUEP9tzFG1UtkZJcx_t9JC2z5N36hgBamQM7M3IL39JFJMtTlUbdzaYV_d4TmiK8LSWhpoomomIT79Lo_17GzI8xwBdmyUCe2GiQfK8LbYimTR9ohQ8A6flGSiBiGmedZwm7N7TsZ9lBQuWlnNzZQTkltOqOkof0jvIV9Aa3xP4447dqY2lJhGvm8TlfhAD_g5-TGfDVbiL9FS8tSaRYSNRktvMVFxJPjIlD9IiD_UxEPSyDXlhBl--kBuQ8SYj9vy1pfkqgdlQz70bF61Q_MtfkChF_ywUbyl_LgTWAEE5pFBww73cIOO5N9yq8tdVQHZdmAwe8folERL6amnSzfhTRzCmu7233ljjs2pdh-BlpPttj3O6LNb86gciy7W6GcH=w1349-h589-no?authuser=1"/></p>
+<p align="center"><i><b>Figure 5.</b> Log in page.</i></p>
+
+<p>If you are an administrator, you can enter your <b>login</b> and <b>password</b> and access the administrative panel (Login: admin & Password: password).</p>
