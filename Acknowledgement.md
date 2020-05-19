@@ -1,0 +1,3 @@
+<h2 align="center"> ACKNOWLEDGEMENT </h2>
+
+To begin with, I would like to say thanks to our lecturer **Mr. Nurlan Shaidullaev** for the knowledge that was gained during these two years in the study of **Java**, **OOP** and **Backend development**. And also thanks to my classmates who helped to consolidate the knowledge gained and to even improve it somewhere. All this facilitated the study of subjects. Thanks again!
