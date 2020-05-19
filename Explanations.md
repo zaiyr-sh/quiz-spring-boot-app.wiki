@@ -12,6 +12,7 @@
 <p>You need to install NodeJS for running React JS Application and installing necessary modules.</p>
 <p><a href="https://dev.mysql.com/downloads/installer/">https://dev.mysql.com/downloads/installer/</a></p>
 <h3 align="center">Deployment</h3>
-• Frontend part: <a href="https://quiz-react-js-app.firebaseapp.com/">https://quiz-react-js-app.firebaseapp.com/</a>
-• Backend part: <a href="https://quiz-spring-boot-app.herokuapp.com/">https://quiz-spring-boot-app.herokuapp.com/</a>
-• Documentation for backend part: <a href="https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/">https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/</a>
+<p>• Frontend part: <a href="https://quiz-react-js-app.firebaseapp.com/">https://quiz-react-js-app.firebaseapp.com/</a></p>
+<p>• Backend part: <a href="https://quiz-spring-boot-app.herokuapp.com/">https://quiz-spring-boot-app.herokuapp.com/</a></p>
+<p>• Documentation for backend part: <a href="https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/">https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/</a></p>
+
