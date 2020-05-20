@@ -1,6 +1,10 @@
 <h2 align="center">Explanation of code</h2>
 <p>In this documentation I have given explanations of how this Quiz Application works. During the creation of the application, I adhered to this <b>architecture concept</b> (class names are completely different):</p>
 <p align="center"><img src="https://lh3.googleusercontent.com/zJLCysKZOC_BlNpe6rA6fPAilpz7Ut_Ck8PHQuBZqkl2QMBgyRJO-bO1XHR-Dt3LvAkh3cEttpXrJZcDuisA5jHEFrs7gpKysPOoSnU_DM1iKO2N_t06f7kbhLKI8ab3aN_lVIm5mAMy1spevy_ZsqB1Jb166fEZoVz9X-KyGLPlgMY9sfXHY2iQMmcuo3eRzyKGVNEzjET3LhasUJRMtVODeg4qLz_6KSGGMJBNOVdp8VgGn9FmK5oFxesnhq2qsy1LXIvAO2vGTMw2m1-QWBT4msYb6LQwSapUX8YgprXrazpTf37nHLoebhRIdHUUBVCtDVXA8sFtkSsJ0FbAX2BMZttYnX_miIZRhe1wdM7Gnso_XF621cfh0hJi7AL_oSD-n4wLopDw3cToptWr62seiffAistsYhoi1bKY9S1Qmha9HzRnq7LR0FECMB3mj9KOWV4ouZr6UW_mIGQKGmJIjZ6JEkq8UpXqSRoEkTiKGVNL_z_PeSKmcwKE3zRkfHfa0dvPQi14lBDNsJom8T8iIOwdO59mSEfTMcwFcF1teozHHx8c0x5IeL4UKvsIaypiwel7SNsboWNWPYmCJW4fVjmftIB1duCKopeoWC3_HHs2WgbP097rTXuaIkgg1kKkseTiXK3FNC4s7CzEdlWdpUwdE-d1V_SLuNbUHUN_QRQx8t5acW3gHegq=w1006-h568-no?authuser=1"/></p>
+<p>You can also see the documentation at this link, thanks to which the front-end developer will be more clear with how to work with the API.</p>
+<p><a href="https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/">https://quiz-spring-boot-app.herokuapp.com/swagger-ui.html#/</a></p>
+Login: <b>admin</b> & Password: <b>password</b>
+--------------------------
 <p>I have explained here step by step so that it will surely help users to become more user friendly with it. For this application I created 11 folders each of which has its own purpose. I will tell
 about each separately in alphabetical order. Below are my explanations:</p>
 <h4>:large_orange_diamond: Config: </h4>
