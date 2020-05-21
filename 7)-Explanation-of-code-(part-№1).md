@@ -6,7 +6,7 @@
 Login: <b>admin</b> & Password: <b>password</b>
 <p align="center"><img src="https://lh3.googleusercontent.com/sUTUt-9-I0yY5T5ViFCw8H5iBir0gn9x99UBVDaRinoqQ0I2Gs45EaOsjTMDH11PoOM4te5KoIWwWe13dN8Qmmdz21cN5elMvFSfGy22CkzaLXCB3P3zOD4c98caE7R7TI7RrYAa6JJoVq8rn-QZ1smXvoH3jRsUbcdPjyJCqIp0WdHdPZ3g7_u50nijKdUZV0bJl6ji7v3f7p8V0W68urw8FhsD_xSyc5ggksAk9sOlQh12INq51MBtb9XL0AAUWhbKpAmLyoybQiKe5AF8K2HItggLcI2GyCOTlzku_NspiJjK3jKM0xUazsiA1SY1RWmQwsyFenEhQNy7WgIrmYwJcb1ETG8QXnqZozzC_hTUI782wPeXP_hYDvM81EXd4nDfo7w2rpV7SEal3O1b_qkIb1MMgfesSBT831ROCCWBp9-oi8ejKdb4c4QwMA2kvALQ6gOugxQAYfkQi3Gqb_6GzZ75x0OVtdbbq_lTUU4yQnznomAqUlgyB8trMYwFt21vhnHUpniN141mrLATcEXctcrkhwAACVj5AoLo6-lbKOdo0GC985fIFWrc3VFU0eDwiWiqnfZ8tMGg9eejTzN7QzmW21BH9AaUJp1KastYctrOJLPZ2QnPs43bcg5XI6ieszTItJsEXYriT8rE3GTPRKuwW7B_pBJnn-dzeh-leV8tBA9kFMakQXwz=w977-h587-no?authuser=1"/></p>
 <p>I have explained here step by step so that it will surely help users to become more user friendly with it. For this application I created 11 folders each of which has its own purpose. I will tell
-about each separately in alphabetical order. Below are my explanations:</p>
+about each separately in order of their location in my application. Below are my explanations:</p>
 <h4>:large_orange_diamond: Config: </h4>
 <p>There are three files in this folder: <b>SwaggerConfig.java</b>, <b>WebConfig.java</b>, <b>WebSecurityConfig.java</b>.</p>
 <p>● Swagger Config</p>
