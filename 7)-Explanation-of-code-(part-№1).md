@@ -36,5 +36,16 @@ This class is responsible for the configuration of the token, password encoding 
 
 
 <h4>:large_orange_diamond: Implementations: </h4>
-----------------------------
+<p>There is only one file in this folder: <b>QuestionServiceImplementation.java</b></p>
+<p>This class is needed to implement the methods that I use in API</p>
+<p>Here I used <b>ModelMapper</b> library for mapping objects. Applications often consist of similar but different object models, where the data in two models may be similar but the structure and concerns of the models are different. Object mapping makes it easy to convert one model to another, allowing separate models to remain segregated.</p>
+<p><a href="http://modelmapper.org/">Link to the library</a></p>
+<p>The goal of <b>ModelMapper</b> is to make object mapping easy, by automatically determining how one object model maps to another, based on conventions, in the same way that a human would - while providing a simple, refactoring-safe API for handling specific use cases.</p>
+<ol>
+<li><b>getAllQuestions()</b> - for getting the full list of questions</li>
+<li><b>createQuestion()</b> - for creating question</li>
+<li><b>deleteQuestionById()</b> - for deleting question by id</li>
+<li><b>getQuestionById()</b> - for getting question by id</li>
+<li><b>addAnswerToQuestion()</b> - for adding answer options to question</li>
+</ol>
 
