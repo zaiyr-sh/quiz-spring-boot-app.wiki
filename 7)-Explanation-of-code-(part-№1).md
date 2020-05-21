@@ -15,11 +15,11 @@ about each separately in order of their location in my application. Below are my
 <p>● WebConfig</p>
 <p>This class is responsible for the ability to make HTTP requests from different platforms. Because the backend part I have is on <b>Heroku</b>, and the frontend part is on <b>Firebase</b>. I used <b>@CorsRegistry</b> annotation that enables CORS for the whole application</p>
 <p>● WebSecurityConfig</p>
-----------------------------
+This class is responsible for the configuration of the token, password encoding and the configuration of the HTTP security.
 <h4>:large_orange_diamond: Filters: </h4>
 <p>There is only one file in this folder: <b>JwtRequestFilter.java</b></p>
 <p>● JwtRequestFilter</p>
-----------------------------
+<p>This class is responsible for filtering the requested token.</p>
 <h4>:large_orange_diamond: Entities: </h4>
 <p>There are two files in this folder: <b>AnswerEntity.java</b>, <b>QuestionEntity.java</b>.</p>
 <p>Entities in JPA are nothing but POJOs representing data that can be persisted to the database. An entity represents a table stored in a database. Every instance of an entity represents a row in the table.</p>
